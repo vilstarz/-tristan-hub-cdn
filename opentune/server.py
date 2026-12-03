@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from flask import Flask, Response, jsonify, request, send_from_directory
-from catalog import search_music
+from catalog import search_music, search_provider
 
 ROOT = Path(__file__).resolve().parent
 app = Flask(__name__, static_folder=str(ROOT / "static"), static_url_path="/assets")
@@ -50,7 +50,8 @@ def response_headers(response):
 
 @app.get("/api/health")
 def health():
-    return jsonify(ok=True, service=SERVICE, accounts=False, audioProxy=False)
+    return jsonify(ok=True, service=SERVICE, accounts=False, audioProxy=False,
+                   searchProvider=search_provider())
 
 
 @app.route("/api/search", methods=["GET", "OPTIONS"])
@@ -62,12 +63,13 @@ def search():
         return jsonify(results=[])
     if len(query) > 160 or any(ord(char) < 32 for char in query):
         return jsonify(error="Use a music search of 160 characters or fewer."), 400
-    key, now = query.casefold(), time.monotonic()
+    provider = search_provider()
+    key, now = (provider, query.casefold()), time.monotonic()
     with lock:
         item = cache.get(key)
         if item and item[0] > now:
             cache.move_to_end(key)
-            return jsonify(results=item[1], cached=True)
+            return jsonify(results=item[1], cached=True, provider=provider)
         address = request.remote_addr or "unknown"
         if os.getenv("RENDER") == "true":
             forwarded = request.headers.get("X-Forwarded-For", "").split(",")[0].strip()
@@ -93,10 +95,10 @@ def search():
             cache.move_to_end(key)
             while len(cache) > 128:
                 cache.popitem(last=False)
-        return jsonify(results=results, provider="OpenTune / ytmusicapi")
+        return jsonify(results=results, provider=provider)
     except Exception:
-        app.logger.warning("YouTube Music search unavailable; no credentials or query logged")
-        return jsonify(error="YouTube Music search is unavailable right now. Please try again later."), 502
+        app.logger.warning("YouTube search unavailable; no credentials or query logged")
+        return jsonify(error="YouTube search is unavailable right now. Please try again later."), 502
     finally:
         inflight.release()
 

@@ -1,3 +1,4 @@
+import os
 import unittest
 from unittest.mock import patch
 import server
@@ -25,6 +26,23 @@ class OpenTuneTests(unittest.TestCase):
         self.assertEqual(first.json['results'][0]['artist'], 'Billie Eilish')
         self.assertTrue(second.json['cached'])
         self.assertEqual(lookup.call_count, 1)
+
+    def test_provider_configuration_partitions_cache_without_exposing_key(self):
+        with patch.object(server, 'search_music', return_value=[]) as lookup:
+            with patch.dict(os.environ, {'YOUTUBE_API_KEY': ''}):
+                self.client.get('/api/search?q=song')
+            with patch.dict(os.environ, {'YOUTUBE_API_KEY': 'private-test-key'}):
+                health = self.client.get('/api/health')
+                first = self.client.get('/api/search?q=song')
+                cached = self.client.get('/api/search?q=song')
+                pages = [self.client.get('/'), self.client.get('/player?channel=test-channel')]
+        self.assertEqual(lookup.call_count, 2)
+        self.assertEqual(health.json['searchProvider'], 'YouTube Data API')
+        self.assertEqual(first.json['provider'], 'YouTube Data API')
+        self.assertTrue(cached.json['cached'])
+        self.assertEqual(cached.json['provider'], 'YouTube Data API')
+        for response in [health, first, cached, *pages]:
+            self.assertNotIn('private-test-key', response.text)
 
     def test_empty_and_invalid_query(self):
         self.assertEqual(self.client.get('/api/search').json, {'results': []})
