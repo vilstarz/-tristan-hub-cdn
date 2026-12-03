@@ -1,0 +1,8 @@
+{
+  "project": "OpenTune",
+  "repository": "https://github.com/harshitethic/OpenTune",
+  "commit": "e1c3d9ae9269662cc571b3a6a54b165cdb5569d5",
+  "license": "MIT",
+  "adaptedCode": "app.py search_music: public ytmusicapi search and result mapping",
+  "changes": "Read-only API, bounded cache and requests, validated IDs, CORS and official visible YouTube player; upstream accounts and database are not exposed."
+}

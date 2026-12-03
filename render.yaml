@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: tristan-opentune
+    runtime: python
+    plan: free
+    autoDeployTrigger: off
+    rootDir: opentune
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 30 server:app
+    healthCheckPath: /api/health
+    buildFilter:
+      paths:
+        - opentune/**
+        - render.yaml
+
