@@ -1,9 +1,91 @@
-# Tristan Hub CDN
+# Tristan Hub CDN Package
 
-A versioned CDN release of Tristan Hub v35, bundling Galactic Games, Study, Side B, Side A, The Verdict and Global Chat.
+This package builds the short W3Schools loader for the complete nine-app v40 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
-The JavaScript runtime restores the full hub inside an HTML runner. All apps remain bundled. This is not a GitHub Pages site and does not redirect to ChatGPT Sites.
+`build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-Public runtime and payload files contain no AI provider credentials. A separately supplied, private configured launcher can add demo account settings in the user's browser. Never upload configured launchers, API keys, tokens or private files to this repository. Anyone receiving such a configured launcher can read its account settings.
+## Version 40
 
-The runtime and payloads use integrity checks. Keep their versions together. Network permissions, provider availability and quotas still apply; this project does not bypass network controls.
+Two apps join the collection: Broadcast and Pocket Arcade. Broadcast accepts a
+nickname and short public message, shown in the front-page live ticker. It uses
+the same PeerJS approach as Side B, with recent text posts held by connected
+visitors. It is not a permanent server, an authenticated account system or a
+guarantee of delivery through blocked networks. Public nicknames are unverified.
+
+Quick exit appears across all apps, modal dialogs and the bundled offline games.
+It navigates to IXL or i-Ready, with a destination selector. Downloaded game tabs
+receive a compact control without changing their document layout. Exit does not
+erase browser history or bypass network rules.
+
+Game Maker mode asks the existing AI provider for a complete HTML game. HTML
+replies offer copy, download and an isolated, sandboxed preview. The AI's voice
+screen is redesigned, while existing microphone consent and provider behavior
+remain. The app credits Tristan Bland without misrepresenting who developed the
+underlying model. No real AI requests are made by the release test suite.
+
+Global Chat handles already-open connections and signaling reconnection without
+discarding its roster. Recent text messages are sent to new visitors. Verdict
+v5 splits large snapshots into bounded frames and reconnects guest signaling;
+both host and guest must use this version. Neither change supplies a TURN relay
+or guarantees operation on networks that block WebRTC.
+
+Pocket Arcade embeds Phaser 3.90 under its MIT license. Snake Arena runs with
+offline bots; Twin Snakes and Paddle Duel are local two-player games; Crash Lab
+uses Matter physics. These are original mini games, not the official Snake.io
+or Turbo Dismount. The latter is linked to its official store page, not copied
+or falsely advertised as bundled. The Games hub has local-game search and a
+two-player category, preserving every original filename and CDN fetch path.
+
+Music supports direct YouTube links through metadata lookup, avoiding a search
+request for known video IDs. Existing playlists, local files and settings remain.
+YouTube API keys are stored per browser origin, never in the public CDN release.
+YouTube quotas and embedding restrictions still apply.
+
+## Version 39
+
+Tristan Music searches public music-video metadata directly through the official
+YouTube Data API and plays recordings with YouTube's visible IFrame Player API.
+The OpenTune Python service is not required by this edition. Search requests
+filter for embeddable music videos and verify video status; regional, age,
+network and playback restrictions can still prevent individual videos playing.
+Normal YouTube controls and ads remain visible, and playback pauses when the
+app is hidden. The player is never covered by the seasonal particle canvas.
+
+Open Music's connection/settings icon and enter a YouTube Data API key once per
+browser origin. It is stored locally, can be removed, and is never included in
+the public CDN files. This is not secret storage from other scripts on the same
+origin: apply appropriate API and website restrictions in Google Cloud. Keys
+are sent only to Google's API in the request header, not in URLs. Repeat search
+results are cached for 30 minutes to reduce quota use. Google API allowances
+still apply, and quota errors do not cause automatic retry loops.
+
+Likes, playlists, the queue, daily discovery, local audio imports, theme settings
+and the other six apps are retained. There is no shared online music account or
+promise of every song. v37 and v38 artifacts are preserved. v38's optional
+OpenTune Free-hosting source remains separate and does not replace this edition.
+
+## Version 37
+
+Tristan Music is the seventh bundled app. It streams available, ungated Audius tracks using the public API; supports search, genre shortcuts, daily discovery, likes, playlists, a reorderable queue, shuffle, repeat, seeking, volume, a sleep timer and supported lock-screen controls. Local audio files are stored in browser IndexedDB and can play without an internet connection.
+
+The separate song finder uses public iTunes catalog metadata and official listening links only. It does not use Apple preview audio or artwork as an entertainment stream. Catalog links are labeled and are not inserted into the audio queue. No app can guarantee a free stream of every song; provider catalog, licensing, regional availability and network access still apply. Music is not copied to the GitHub repository, and the app requires no extra API key or subscription.
+
+The v36 Global Chat protocol namespace remains unchanged, so v36 and v37 guests can share the same live rooms.
+
+## Version 36
+
+Global Chat now connects in read-only mode before a nickname is chosen. Its online list counts named participants, not anonymous viewers, and reports unavailable connections honestly. Choosing a nickname promotes that same connection; the host rejects unnamed message, typing and reaction packets. Version 36 rooms use a new protocol namespace and do not connect to v35 rooms, so everyone should use the new loader together.
+
+Messages support quoted replies, copy actions and search of messages already received in this browser. The original 1,000 online GIFs and eight offline GIFs remain. A separate 38-item collection uses verified animated Tenor uploads dated in 2026, with original-upload credits. Upload year is not a claim that the underlying meme originated in 2026 or has a particular popularity ranking.
+
+Study adds conversation search, edit-and-resend drafts, code-copy buttons, and reviewable prompts for practice quizzes, worked examples and accuracy checks. Existing provider selection, conversation memory, streaming, word reveal and request timeouts are preserved. Follow-up drafts are not sent until the user sends them. An accuracy prompt does not perform web verification automatically.
+
+## Publishing Status
+
+Publication is recorded in `publication.json` only after the exact pushed files are verified on the CDN. GitHub Pages is not required. No fake CDN URL or placeholder launcher is provided.
+
+The public release contains no provider credentials. A private configured launcher supplies the original demo credentials through script data attributes. The runtime adds them to the Study app only in the visitor's browser; they are not sent to the CDN in the URL or fetch request. Anyone who receives the configured launcher can still read and use those credentials. They are not hidden or encrypted. Never upload that launcher to a public repository. CDN caches can retain published files after upstream deletion.
+
+After publishing only the manifest's `releaseFiles`, use the full commit-pinned jsDelivr runtime URL with `make-launcher.mjs`. It verifies every actual CDN file before writing public and private configured HTML/TXT launchers. Subresource integrity pins the runtime; SHA-256 verifies each payload and the restored template. No live AI request is made by the test suite or publication verifier.
+
+Network access is still required. Reachability of existing game URLs does not guarantee every CDN path, AI provider, media endpoint or WebRTC connection is allowed. This package does not bypass provider quotas or school network controls.
