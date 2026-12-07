@@ -1,10 +1,31 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v41 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v42 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 41
+## Version 42
+
+Music is audio-only. Available, ungated Audius streams and imported local files
+play through the native audio element. No YouTube player, hidden video or audio
+extraction is used. The shared YouTube key now supplies official-link catalog
+metadata only. Saved YouTube likes and playlists remain links, but they are
+removed from the playable queue. Native seeking, playlists, shuffle, repeat,
+sleep timer, local IndexedDB files and lock-screen controls remain available.
+The catalog does not include every recording; official-link results do not
+promise an in-app stream. A live Audius stream played in the browser test.
+
+Study has a compact composer, a response-style menu, collapsible desktop
+navigation, a phone drawer and readable, uncut assistant replies with icon
+actions. The original Gemini request function, progressive word reveal, stop
+behavior and clock font were compared against v41 and remain unchanged. No
+live AI request was used in testing. Provider quotas and network limits remain.
+
+Galactic Games and the other six apps are retained. Research did not verify
+authorized original browser source for Snake.io or Turbo Dismount; no fan-made
+clone is newly bundled or presented as either original game.
+
+## Version 41 (Previous)
 
 Pocket Arcade is no longer a hub app. Its four original mini games are normal
 cards inside Galactic Games, with the existing favorites, recent games, search,
