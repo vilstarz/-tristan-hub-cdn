@@ -38,7 +38,13 @@ two-player category, preserving every original filename and CDN fetch path.
 
 Music supports direct YouTube links through metadata lookup, avoiding a search
 request for known video IDs. Existing playlists, local files and settings remain.
-YouTube API keys are stored per browser origin, never in the public CDN release.
+The full downloadable hub and its configured short launcher now supply the
+owner's shared YouTube connection automatically, including in a fresh browser.
+No visitor key entry is needed. A personal browser key can override the shared
+default; "Use shared connection" removes that override. Everyone using the
+shared key consumes the same YouTube project allowance. Keys in shared HTML are
+readable, not hidden. Public CDN assets still contain no provider credentials;
+the configured launcher restores them locally after integrity verification.
 YouTube quotas and embedding restrictions still apply.
 
 ## Version 39
@@ -51,8 +57,8 @@ network and playback restrictions can still prevent individual videos playing.
 Normal YouTube controls and ads remain visible, and playback pauses when the
 app is hidden. The player is never covered by the seasonal particle canvas.
 
-Open Music's connection/settings icon and enter a YouTube Data API key once per
-browser origin. It is stored locally, can be removed, and is never included in
+The unconfigured public launcher can still use a personal YouTube key through
+Music's settings. It is stored locally, can be removed, and is never included in
 the public CDN files. This is not secret storage from other scripts on the same
 origin: apply appropriate API and website restrictions in Google Cloud. Keys
 are sent only to Google's API in the request header, not in URLs. Repeat search
@@ -84,7 +90,7 @@ Study adds conversation search, edit-and-resend drafts, code-copy buttons, and r
 
 Publication is recorded in `publication.json` only after the exact pushed files are verified on the CDN. GitHub Pages is not required. No fake CDN URL or placeholder launcher is provided.
 
-The public release contains no provider credentials. A private configured launcher supplies the original demo credentials through script data attributes. The runtime adds them to the Study app only in the visitor's browser; they are not sent to the CDN in the URL or fetch request. Anyone who receives the configured launcher can still read and use those credentials. They are not hidden or encrypted. Never upload that launcher to a public repository. CDN caches can retain published files after upstream deletion.
+The public release contains no provider credentials. A configured launcher supplies the existing AI credentials and shared YouTube key through script data attributes. The runtime adds them to Study and Music only in the visitor's browser; they are not sent to the CDN in the URL or fetch request. Anyone who receives the configured launcher can still read and use those credentials. They are not hidden or encrypted. Never upload that launcher to a public repository. CDN caches can retain published files after upstream deletion.
 
 After publishing only the manifest's `releaseFiles`, use the full commit-pinned jsDelivr runtime URL with `make-launcher.mjs`. It verifies every actual CDN file before writing public and private configured HTML/TXT launchers. Subresource integrity pins the runtime; SHA-256 verifies each payload and the restored template. No live AI request is made by the test suite or publication verifier.
 
