@@ -1,10 +1,32 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v40 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v41 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 40
+## Version 41
+
+Pocket Arcade is no longer a hub app. Its four original mini games are normal
+cards inside Galactic Games, with the existing favorites, recent games, search,
+two-player category and play-time tracking. Seven additional original-game HTML
+loaders are included in Galactic Games rather than downloaded at launch. Their
+original filenames remain unchanged; required assets still load from their
+original CDNs. Basket Random and Boxing Random use public GameDistribution
+players advertised by their publisher. Other games retain the existing
+jsDelivr fetch path. No imitation is labeled as the official Snake.io or Turbo
+Dismount, and no framing restriction is bypassed.
+
+Announcements now use ntfy's public HTTPS relay instead of a sleeping visitor's
+browser. SSE falls back to bounded HTTP polling, with timeouts, retry backoff,
+acknowledged posting and honest offline states. The announcement connection
+does not use PeerJS or delay other apps. Public nicknames are unverified; posts
+may be cached by the service and should never contain private information.
+The external service's own availability, rate limits and network reachability
+still apply. Global Chat now generates guest IDs locally, as Side B does, instead
+of depending on an extra HTTP ID-allocation request. The existing shared music
+connection and AI configurations are retained.
+
+## Version 40 (Previous)
 
 Two apps join the collection: Broadcast and Pocket Arcade. Broadcast accepts a
 nickname and short public message, shown in the front-page live ticker. It uses
