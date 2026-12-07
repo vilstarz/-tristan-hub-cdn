@@ -1,10 +1,58 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v44 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v45 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 44
+## Version 45
+
+Galactic Games adds two playable, clearly credited community games from GitHub:
+Ouro by CatanCats, displayed as Snake.io (fan-made), and Crash Test Hero by
+NewKrok, an explicitly different Turbo-Dismount-style crash game. Neither is
+represented as the official Kooapps or Secret Exit game. Both launch from game
+cards into new blank tabs, with favorites, recent games, Quick Exit, actual
+gameplay thumbnails and play-time tracking that starts only after readiness.
+The original games, two-player category and jsDelivr fetch/open path remain.
+
+Ouro's unmodified offline HTML is embedded. Its AGPL-3.0 license and complete
+corresponding source ZIP are available in Source & credits. An optional Google
+font may fail without preventing gameplay. Crash Test Hero's MIT-licensed
+modules load from NewKrok/nape-js commit
+76ab342568c24fbd37f12086775ed4bb2025337d, with the published nape-js 3.43.0
+engine. No physics engine was reimplemented. Its separate launcher and touch
+buttons are provided by the hub. Source links and the complete license are
+included. Internet access to those CDNs is required for this game.
+
+The Igu2012 Turbo Dismount WebGL port was tested but not shipped: its engine
+initialized, then stalled on a visibly broken scene. A ready engine was not
+treated as verified playable content. Original Turbo Dismount installation
+links remain separate. This release does not claim to include that original.
+
+Live Voice now uses low-sensitivity speech activity detection and
+NO_INTERRUPTION, so background audio activity cannot discard queued reply
+speech. Noise-only transcript annotations do not create AI requests. The
+manual end control still stops playback and closes the microphone/socket.
+Actual words still pass through the normal voice pipeline. This intentionally
+disables automatic barge-in; it is not a promise of perfect speech detection.
+Normal text requests, model routing and progressive reveal are unchanged.
+Tests used mocked audio/socket/transcript events, not real microphone hardware
+or billed AI requests.
+
+Music retains YouTube as the default and adds an optional official Spotify
+track/album/playlist embed with saved links, deletion, search links and clean
+player teardown. Mainstream song metadata was checked in an actual Spotify
+embed. Full-song playback was not verified: previews, account requirements,
+region, browser permissions and service availability still apply. No Spotify
+API key, new subscription, Audius default, hidden YouTube player, audio ripping
+or proxy is introduced. YouTube owner embedding restrictions cannot be fixed
+by this page. The visible YouTube player and local audio remain available.
+
+Side A, Side B, Verdict, Global Chat and Broadcast are byte-identical to v44.
+No Pocket Arcade app tile is restored. No plan was upgraded. Public CDN files
+contain no Gemini, Puter or YouTube credentials; the user's configured local
+launcher supplies the existing shared demo configuration.
+
+## Version 44 (Previous)
 
 Galactic Games now has an official Snake.io entry that opens https://snake.io/
 in a separate tab. It is Kooapps' actual online site, not Snake Arena renamed,
