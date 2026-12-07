@@ -1,10 +1,32 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v43 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v44 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 43
+## Version 44
+
+Galactic Games now has an official Snake.io entry that opens https://snake.io/
+in a separate tab. It is Kooapps' actual online site, not Snake Arena renamed,
+not a copied GitHub mirror and not an offline game bundle. The card explicitly
+labels its online destination and uses the publisher's official application
+artwork. Search, favorites and recent entries work. Active playtime is not
+invented for this cross-origin game, and no frame restriction is removed. Hub
+utilities remain in the hub tab; no code is injected into the official site.
+
+Turbo Dismount is not bundled as a working original browser game. Matching
+searches show clearly labeled installation links for the actual Secret Exit
+release on Steam and Google Play, not a Play button or a renamed substitute.
+The legacy Y8 listing required Unity Web Player in the actual browser check;
+the checked GitHub browser project identified itself as a fan-made clone.
+
+The existing game filenames, seven included HTML loaders, four custom mini
+games and original jsDelivr fetch/open system remain. The other seven apps
+are byte-for-byte unchanged from v43. This is a partial fulfillment of the
+request for both original games, not a claim that Turbo Dismount's original
+code was found or that the external Snake.io game works offline.
+
+## Version 43 (Previous)
 
 YouTube is restored as Music's default catalog and playback source, as requested.
 An official, visible 200-by-200 player stays beside the library on desktop and
