@@ -1,10 +1,31 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v42 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v43 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 42
+## Version 43
+
+YouTube is restored as Music's default catalog and playback source, as requested.
+An official, visible 200-by-200 player stays beside the library on desktop and
+under the search bar on phones. It remains visible while scrolling and is not
+covered by seasonal particles. No player loads or autoplays before selection.
+Background tabs pause YouTube playback; closing the player stops it. No audio
+extraction, hidden iframe, proxy or bypass of embedding restrictions is used.
+
+The existing shared key is supplied automatically through the configured
+launcher. Saved YouTube likes and playlists become playable again. Known
+nonembeddable results stay official links instead of entering the queue. Player
+errors offer another-recording search and an official link, without retry loops
+or an automatic Audius switch. Native local audio imports, seeking, queue,
+shuffle, repeat, sleep and playlist controls remain. Provider availability,
+quotas, ads, browser autoplay rules and recording restrictions still apply.
+
+The other seven apps, including Study's request and reveal code, are unchanged.
+See qa/youtube43-results.json for controlled-player checks and separately
+recorded actual YouTube search/playback evidence.
+
+## Version 42 (Previous)
 
 Music is audio-only. Available, ungated Audius streams and imported local files
 play through the native audio element. No YouTube player, hidden video or audio
