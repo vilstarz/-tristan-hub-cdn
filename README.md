@@ -1,10 +1,43 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v47 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v48 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 47
+## Version 48
+
+Study now asks its AI provider for a concise conversation title after the first
+substantive answer. Naming is enabled by default and runs separately from the
+reply, with an eight-second budget and cancellation when the next question
+starts. Manual names are retained. A local fallback is used only when naming
+cannot complete; no local rule is claimed as an AI-generated title. This extra
+request consumes provider allowance. The existing v47 browser database,
+messages, images, drafts, temporary mode and chat management remain.
+
+Direct chat recovery starts at most one second model after three seconds with
+no answer text, while leaving the original request alive. The first model to
+produce text wins. A blocked/denied backup cannot cancel a working original.
+Nonresponsive attempts have bounded first-text deadlines and release Send.
+Broken streams retain partial answers, Stop cancels both attempts, and a
+network failure can use the existing standard Gemini JSON recovery once.
+Authentication and quota errors are not retried in loops. Cancellation may
+not prevent provider charges for a request already accepted by that provider.
+No quota bypass or guarantee on restricted networks is claimed.
+
+Legacy shared-Puter.js settings migrate once to the configured Direct API.
+Unexpected setup failures display an error and release the composer. The
+selected model is not permanently changed by an automatic fallback. Normal
+word reveal, clock placement and the voice repair remain.
+
+The title toolbar and floating Find row are gone from the conversation view.
+Temporary chat, saved-chat actions, follow-ups and response timings are kept
+in menus. User-message editing is a compact icon; mobile labels remain visible.
+All seven other apps are byte-identical to v47. Controlled tests now click the
+actual Send button through HTTP responses rather than only inserting messages.
+Separate small live Gemini and Puter Direct checks returned answers and actual
+generated titles on the local PC. School-network access was not verified.
+
+## Version 47 (Previous)
 
 Study autosaves each conversation from its first sent message and updates it
 without duplicate manual saves. Concise topic titles skip generic greetings
