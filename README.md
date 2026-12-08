@@ -1,10 +1,41 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v45 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v46 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 45
+## Version 46
+
+Repairs Study speech input without changing normal chat or the other seven
+apps. Gemini Live uses HIGH start-of-speech sensitivity again, a shorter
+speech-start padding, automatic microphone gain and the existing 16-kHz PCM
+stream. NO_INTERRUPTION remains: noise activity cannot discard reply audio.
+
+Browser speech-to-text and Dictate now share one recognition lifecycle.
+Partial transcripts are retained and committed when the service ends or the
+text settles. Silence retries twice instead of immediately closing voice
+chat. Permission, network, device and language errors are distinct and are
+not mislabeled as silence. Aborted recognizers detach callbacks and timers,
+preventing stale events from canceling the next turn. Dictate preserves the
+existing typed draft. No audio clips are recorded or saved.
+
+Voice mode is visible outside advanced settings. A local Test microphone
+button and input-level meter separate missing input from missing recognized
+words. Live mode has an optional input-device selector; browser transcription
+uses the browser/system default microphone. Expired selected-device IDs fall
+back to the default. All test/capture resources close on stop, dialog close,
+hidden tabs and page exit. Blocked editor permissions are detected in both
+modes; this cannot bypass browser or network restrictions.
+
+The regression suite exercises actual Chrome synthetic microphone capture
+through the AudioWorklet, nonzero 16-kHz PCM packets and a controlled Live
+socket, plus controlled SpeechRecognition events, silence, interim-only
+results, duplicate/stale callbacks, denied permission and editor policy.
+No physical microphone, real browser speech backend or paid AI request was
+used. These limits are explicit in qa/voice46-results.json. The short loader
+is commit-pinned: use the new v46 loader to receive the repair.
+
+## Version 45 (Previous)
 
 Galactic Games adds two playable, clearly credited community games from GitHub:
 Ouro by CatanCats, displayed as Snake.io (fan-made), and Crash Test Hero by
