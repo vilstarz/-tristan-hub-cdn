@@ -1,10 +1,43 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v46 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v47 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 46
+## Version 47
+
+Study autosaves each conversation from its first sent message and updates it
+without duplicate manual saves. Concise topic titles skip generic greetings
+and summarize the request instead of copying its first sentence. Local naming
+is the default and makes no extra AI requests. An optional AI-title checkbox
+uses one bounded background request per thread on the existing direct provider
+connection, is cancelled when another normal request starts, and preserves the
+local title on failure. It is off by default and can consume provider quota.
+
+The sidebar groups chats by date, wraps long titles and supports pinning,
+renaming, deletion and Markdown export. Saved-chat search covers message text.
+Full visible threads, safe image attachments and independent per-chat drafts
+reopen together; the existing provider context window is unchanged. Existing
+manual saves migrate once while retaining their original legacy copies.
+Concurrent edits from separate tabs save a copy instead of overwriting data.
+
+Chats stay on this browser/origin, with IndexedDB, localStorage fallback and an
+honestly labelled visit-only memory fallback. Write errors retain the previous
+saved copy and report Not saved. Export before closing when storage fails.
+Temporary conversations do not enter saved threads, legacy memory or drafts;
+messages still reach the selected provider when sent. Clearing browser data,
+private mode or changing runner origins can lose local chats. Saving at page
+exit is best effort, not guaranteed after abrupt termination. No shared online
+account system or unlimited browser storage is claimed.
+
+Normal provider routing, word reveal and the v46 voice behavior are unchanged.
+The other seven apps are byte-identical to v46. Controlled browser tests cover
+autosave, meaningful titles, long threads, images, drafts, migration, partial
+replies, concurrent tabs, temporary mode and storage errors. No paid/live AI
+request is used; optional naming is checked with a fixture. Use the new pinned
+v47 loader to receive these changes.
+
+## Version 46 (Previous)
 
 Repairs Study speech input without changing normal chat or the other seven
 apps. Gemini Live uses HIGH start-of-speech sensitivity again, a shorter
