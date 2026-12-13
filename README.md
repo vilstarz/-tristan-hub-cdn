@@ -1,10 +1,21 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v50 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v51 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 50
+## Version 51
+
+Galactic AI replaces fake startup/loading steps with one seven-second branded
+cinematic: starflight, a flying and assembling logo, animated Galactic lettering,
+a personalized greeting and Tristan Bland credit. Hyperdrive adds a star burst.
+Skip is immediate, and reduced motion bypasses the animation. This is an intro,
+not a display of network or AI loading. It makes no provider requests and never
+holds the page open waiting for browser storage. Existing profiles and drafts
+are preserved. The eight other app payloads and AI request/voice/autosave modules
+are unchanged from v50. Use the new v51 pinned loader to receive this change.
+
+## Version 50 (Previous)
 
 The hub adds Tristan Code Studio, a standalone vanilla HTML/CSS/JavaScript
 runner with separate-file and single-HTML editing, opt-in live preview,
