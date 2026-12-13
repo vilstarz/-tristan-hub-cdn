@@ -1,10 +1,34 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v48 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete eight-app v49 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 48
+## Version 49
+
+Galactic AI adds a code workspace with an editable single-file draft, copy,
+download, HTML preview and desktop/phone framing. It is a side panel on large
+screens and a full-width tool on phones. Previews start only on request and
+are torn down when closed. Non-HTML source is not executed. The iframe uses a
+script-only sandbox and a restrictive CSP; it cannot access the parent document
+or storage. This is not a claim of perfect protection from malicious or slow
+scripts, and external dependencies may not work inside the restricted preview.
+
+Selected assistant text can be inserted into an editable quoted draft without
+discarding existing typing or automatically sending it. Conversation branching
+copies the chosen prefix into a separate saved thread, preserves the original
+and its draft, inherits its title with a Branch suffix and provides a return
+link. Temporary chats cannot be persisted through the branch action. Temporary
+workspace contents remain visit-only even after changing back to a normal chat.
+
+These three tools make no automatic AI requests. Existing AI-generated titles,
+provider quotas, v48 recovery, progressive reveal, voice and the clock remain.
+The other seven apps are byte-identical to v48. New controls stay in composer,
+code-block and reply menus rather than adding toolbars to every conversation.
+Browser tests cover actual UI actions, interactive previews, downloads, safe
+quote rendering, saved branches, storage/privacy and responsive layouts.
+
+## Version 48 (Previous)
 
 Study now asks its AI provider for a concise conversation title after the first
 substantive answer. Naming is enabled by default and runs separately from the
