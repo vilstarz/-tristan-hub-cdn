@@ -1,10 +1,32 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete eight-app v49 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v50 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 49
+## Version 50
+
+The hub adds Tristan Code Studio, a standalone vanilla HTML/CSS/JavaScript
+runner with separate-file and single-HTML editing, opt-in live preview,
+explicit Run/Stop, a console, import/export, local drafts and phone/desktop
+framing. Source runs in a script-only iframe with restricted resources by
+default. HTTPS resources can be permitted explicitly. Downloaded HTML has no
+Studio restrictions; the preview is not a perfect malicious-code boundary.
+
+Galactic AI adds a skippable startup, first-run local profile, interests,
+personality, response preferences and a Tristan Bland welcome animation.
+There is no new sign-in service. Profile preferences are included in provider
+messages. Startup makes no AI requests, honors reduced motion, retains old
+conversations and protects unfinished drafts. Existing recovery, voice,
+autosave, titles, word reveal and v49 workspace modules are unchanged.
+
+Galactic Games gains an original console-style dashboard with a game-art
+spotlight, horizontal shelves, Continue Playing and the full catalog. Original
+filename loading and included/community games remain. The other six existing
+app payloads are retained. No Xbox affiliation or new provider is implied.
+Use the new pinned v50 loader; older pinned releases do not self-update.
+
+## Version 49 (Previous)
 
 Galactic AI adds a code workspace with an editable single-file draft, copy,
 download, HTML preview and desktop/phone framing. It is a side panel on large
