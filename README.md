@@ -1,10 +1,38 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v51 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v53 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
-## Version 51
+## Version 53
+
+Galactic AI gains a complete ten-second moon mission with embedded lander art,
+a NASA lunar image, descent, dust, footprints, a Galactic flag and animated
+branding. It includes a genuine 8.85-second NASA Apollo 11 radio excerpt plus
+local WebAudio effects and mute. No microphone or AI provider is used. If
+autoplay is denied, Start with sound begins the full sequence after permission;
+Watch silently also runs the full duration. There is no Skip button or Escape
+shortcut. Browser/tab controls and Quick Exit remain available. Hidden playback
+pauses both sound and visuals and releases resources on exit. The prior motion
+skip repair is retained; v52 was prepared but not separately published.
+
+Sources and rights notes are in the local intro53-assets.json, including the
+NASA Historical Sounds page and NASA/JPL/USGS Moon-image credit. The custom
+lander uses built-in imagegen; its saved prompt records provenance. No NASA
+endorsement or commercial voice/publicity-rights clearance is claimed. The
+other eight apps and AI request/voice/autosave modules remain unchanged.
+
+## Version 52 (Prepared, Superseded)
+
+Fixes the reproduced instant-skip bug: saved background motion OFF no longer
+cancels the entire Galactic intro. System reduced motion keeps a visible still
+intro with an explicit Play animation action. Replay can explicitly request
+motion without changing background/system settings. A hidden-tab lifecycle
+waits/pauses rather than spending the seven-second clock before the user sees
+it. The intro displays v52 to distinguish older pinned copies. Other eight
+apps and the AI request/voice/autosave modules remain unchanged.
+
+## Version 51 (Previous)
 
 Galactic AI replaces fake startup/loading steps with one seven-second branded
 cinematic: starflight, a flying and assembling logo, animated Galactic lettering,
