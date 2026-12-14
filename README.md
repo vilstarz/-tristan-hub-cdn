@@ -1,8 +1,18 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v53 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v54 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 54
+
+The moon mission starts immediately. There is no sound-choice screen, and no
+autoplay or decoder promise can stall the visual clock. Browser-permitted
+sound is attempted automatically; optional unmute starts at the correct scene
+offset. New countdown, warp rings, satellite flyby, landing target/telemetry,
+terrain and astronaut keep the same ten-second length. No Skip button is
+added. The other eight apps and AI network/voice/autosave/workspace modules
+remain unchanged. Existing NASA media credits and rights notes still apply.
 
 ## Version 53
 
