@@ -1,8 +1,24 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v54 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v55 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 55
+
+Galactic Games gains a console/storefront navigation rail, top search, featured
+selector, portrait covers and responsive shelves. All original games, daily
+picks, favorites, two-player filters and playtime tracking remain. It embeds
+matched real artwork/icons for 1,036 entries (937 unique resized images).
+Unmatched ports/ROM hacks have an honest missing-art tile, not a fake cover.
+Artwork credits identify GN-Math, Seraph, UGS and Libretro sources; images
+remain copyrighted by their respective creators. The full local manifest
+records sources and validation results. No runtime artwork search is required.
+
+The AI mission defaults to sound enabled in each fresh session, ignoring old
+saved mute preferences. Browser autoplay limits still apply; optional unmute
+never restarts the visuals. AI networking, chat voice, saves and workspace are
+unchanged, as are the seven other apps.
 
 ## Version 54
 
