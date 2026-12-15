@@ -1,8 +1,24 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v56 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v57 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 57
+
+Game launch embeds the user-selected 0:20-0:33 section of the uploaded
+reference video, at normal speed. It shows the rift-to-island sequence in the
+same new game tab, not an approximate 3D astronaut scene. The gameplay crop
+fits without stretching and retains visible source credit. The original
+upload is embedded; TikTok or a video hosting service is not contacted.
+
+The existing prerecorded HeyGen announcement, default-on audio, mute control,
+parallel original-filename game fetch, same-tab handoff/retry and cleanup
+remain. Autoplay-denied video continues muted. Reduced-motion skips playback,
+and media failure does not prevent a game from opening. All eight other app
+payloads are unchanged from v56. See the source manifest and focused test in
+`../tristan-hub-seasonal/assets/rift57-source.json` and
+`../tristan-hub-seasonal/qa/game-launch57-results.json`.
 
 ## Version 56
 
