@@ -1,8 +1,25 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v57 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v58 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 58
+
+Game launch is cut to 0:20-0:27. Four seven-second MP3 excerpts extracted from
+the user's uploaded videos are embedded directly: Fishy on Me, London,
+Janice STFU and Hotline Bling, with artists supplied by the user. A random
+selection avoids the previous song, without a YouTube player, external music
+request, or online music account. The earlier streaming prototype was not
+published. These are uploaded excerpts, not complete third-party downloads.
+
+Music is ducked under the announcement and controlled by the launch sound
+icon/settings. Pause/resume follows the video offset. Music sources stop at
+the seven-second cutoff and are disposed before the same-tab game handoff.
+Other app payloads are unchanged from v57. See `launch-audio58-results.json`
+and `game-launch58-results.json` in the seasonal package's QA directory for
+actual decoded-audio/output, cleanup, mobile layout and navigation checks.
+Autoplay permission is still determined by the browser.
 
 ## Version 57
 
