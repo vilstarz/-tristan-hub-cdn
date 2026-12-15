@@ -1,8 +1,24 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v58 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v59 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 59
+
+Launch now lasts ten seconds: seven seconds of the embedded reference video
+(0:20-0:27), then a single white-flash/fade arrival transition for three seconds.
+The uploaded MP3 excerpts last ten seconds and play through the transition.
+The spoken announcement and its audio payload are removed. Launch music still
+uses no YouTube player, streaming service, API key or external audio request.
+
+Each new launch defaults to sound on. Old saved mute settings no longer force
+silence; muting one launch does not mute the next. A dedicated AudioContext
+is resumed within the real launch click before popup preparation. Late resume
+is observed rather than permanently muted after 250 ms. Browser-denied audio
+still needs a tap, and no system/browser setting is changed. Contexts, music
+sources and transition frames are cleaned up on handoff or cancellation.
+Reduced motion skips the flash. The other eight apps are unchanged from v58.
 
 ## Version 58
 
