@@ -1,8 +1,26 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v59 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v60 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 60
+
+Launch music now belongs to the active game tab and plays through a native
+media element, without a parent/background AudioContext. The sound button
+directly retries playback and recreates stalled/failed media. Playing status
+reflects the actual song, not a running audio engine. Embedded MP3 playback
+is primary; byte-identical uploaded excerpts on this CDN are the fallback
+for browsers that reject embedded media. No third-party music player is used.
+
+The 10-second video/flash sequence, random tracks, no narrator, same-tab game
+handoff, original fetch URL and eight other app payloads are unchanged.
+Native audio recovery is tested in Chrome and Windows WebKit, including the
+live CDN files. Full intro/route tests use Chrome. A physical iPhone/speaker
+test is still needed; browser policy and system audio routing are respected.
+
+Only `release/` files, this README and four user-uploaded launch-audio excerpts
+are public. Provider configuration stays in the existing private launcher.
 
 ## Version 59
 
