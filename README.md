@@ -1,8 +1,22 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v55 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v56 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 56
+
+Galactic Games opens each selected game in one new tab, with an original
+Galactic Arrival banner, Three.js space pilot, infinity rifts, hyperspace
+trails, artwork and an embedded prerecorded announcer. The game downloads in
+parallel, then replaces the animation in that same tab. Includes same-tab
+retry, cancellation, mute, launch settings, reduced motion, no-WebGL fallback
+and GPU/audio cleanup. Remote filenames/CDN routes, included games, minigame
+modes and fan-game credits remain. The 3.503-second HeyGen Voice clip is
+embedded: no ElevenLabs key and no per-launch speech/AI API request. The
+reference Fortnite clip is inspiration only; no footage, logo, game character
+asset or soundtrack was copied. Three.js carries its embedded MIT license.
+The AI intro and all eight non-games app payloads are unchanged from v55.
 
 ## Version 55
 
