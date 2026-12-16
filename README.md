@@ -1,8 +1,27 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v60 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v61 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 61
+
+Side B recovers signaling/peer failures without discarding the room, preserves
+identity and approved resume tokens, serializes media track changes and adapts
+screen sharing with lower upload budgets and receiver latency targets where
+supported. Global Chat keeps healthy channels alive, negotiates heartbeats,
+continues backoff and restores after offline/foreground events. The Verdict
+retries the same request ID once and preserves healthy channels and players.
+
+Air Hockey, Meteor Volley, Lightcycle Duel and Reaction Duel are fully bundled
+local two-player games inside Galactic Games, with real gameplay thumbnails.
+They use bundled Phaser, not a new game service. The existing video/music
+launch is unchanged. The five unrelated app payloads remain identical to v60.
+
+Recovery tests use real local WebRTC with controlled signaling outages; a
+separate private-room test reaches public PeerServer without mocking it.
+Different physical networks, school Wi-Fi and guaranteed zero-lag video are
+not claimed. No paid plan, new API key, proxy or replacement server is added.
 
 ## Version 60
 
