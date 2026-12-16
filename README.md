@@ -1,8 +1,26 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v61 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v62 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
+
+## Version 62
+
+The megaphone button on the hub and Broadcast app opens Tristan announcements.
+The agreed HTML demo key unlocks text, up to three images, and a local preview.
+Send publishes a full-screen four-second overlay to connected bundled apps
+and game tabs, including fullscreen games and the game-launch transition.
+It does not cover external websites or closed tabs. The HTML lock is bypassable,
+not real server-side authorization. The public topic is not a secret channel.
+
+Announcements use the existing ntfy service on a separate topic, native WebSocket
+with fresh SSE fallback, and one subscription per browser origin where supported.
+Duplicate, stale and cached-message replay are prevented. Images are resized,
+metadata-stripped, uploaded only after Send and temporarily retained by the relay.
+The overlay has dismiss and a four-second progress indicator; local mini-games
+pause and resume. Relay outages and rate limits can still prevent delivery.
+No delivery-to-every-viewer guarantee is made. All nine apps, previous connection
+repairs, game filenames, launch video and uploaded music remain.
 
 ## Version 61
 
