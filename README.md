@@ -4,6 +4,25 @@ This package builds the short W3Schools loader for the complete nine-app v63 hub
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
+## Direct CDN Website
+
+The root `index.svg` is a native SVG entry for opening the hub directly on
+jsDelivr. It uses a standard foreignObject and an HTML srcdoc iframe, retaining
+the existing verified hub.js and JSON payloads. It does not redirect to or load
+the Cloudflare site; the visible backup link is optional and manual.
+
+Open `https://cdn.jsdelivr.net/gh/vilstarz/-tristan-hub-cdn@main/index.svg`.
+The bare entry contains no provider credentials. An optional configuration
+fragment supplies the same client settings as the private W3Schools loader.
+Configuration fragments are not sent in HTTP requests and are not in this
+repository, but anyone holding a configured link can read its client settings.
+Do not confuse this with encryption or server-side authentication.
+
+All nine apps, mobile layout, game launching, fullscreen and invalid-link
+handling have browser checks. Desktop Android/iPhone emulation does not imply
+physical-phone or school-network testing. This is a shared CDN origin, not a
+dedicated origin for private browser storage. See `SVG-ENTRY.md` for details.
+
 ## Version 63
 
 Fixes sender-only announcements when viewers cannot maintain a live stream.
