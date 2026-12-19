@@ -1,0 +1,321 @@
+{
+  "version": 64,
+  "apps": [
+    "games",
+    "study",
+    "side-b",
+    "side-a",
+    "verdict",
+    "global-chat",
+    "music",
+    "broadcast",
+    "code-studio"
+  ],
+  "htmlBytes": 57808242,
+  "runtimeBytes": 156231,
+  "htmlSHA256": "0bdedf3bd6c8c0af5b97ef338b1b4f6d09ab760cf8f3a2e028bbef3c29f713ce",
+  "runtimeIntegrity": "sha384-zc5lkVRn/VsmBpxIlhnm1bWrBVoBltZlVmDSKs4AyGsjspV8Iubko44+77yW1C84",
+  "credentialsInPublicFiles": false,
+  "chunks": [
+    {
+      "file": "hub-payload-00.json",
+      "bytes": 1000012,
+      "sha256": "bd0e5251b84e4ef0414550b942a200ee8552a2ad0cff9292873168d1e69eaba6"
+    },
+    {
+      "file": "hub-payload-01.json",
+      "bytes": 1000012,
+      "sha256": "5bc85c702e86200fed40b4cfa00a07b552332289b2712e0f779f745e55b84a52"
+    },
+    {
+      "file": "hub-payload-02.json",
+      "bytes": 1000012,
+      "sha256": "1b797aadc7c1742a523aeb875d6f71b439f8cb10360cbc698c54bf0809443d3b"
+    },
+    {
+      "file": "hub-payload-03.json",
+      "bytes": 1000012,
+      "sha256": "5a5db45408a27ec63b30a99dad051837509581494e15f310e9c217ee44cd400e"
+    },
+    {
+      "file": "hub-payload-04.json",
+      "bytes": 1000012,
+      "sha256": "4231520aa4193cb15d519a3c816eb2f59a1c33ffeb00656f8f1086a165c1d139"
+    },
+    {
+      "file": "hub-payload-05.json",
+      "bytes": 1000012,
+      "sha256": "b65378daa331bc4fdc9043ae8a817ff9fcf90ea57a63f3c227a0b227c99d4933"
+    },
+    {
+      "file": "hub-payload-06.json",
+      "bytes": 1000012,
+      "sha256": "fa68f50e22aa9f3156327629b54a322ac9c6588fa5da43ec370e43cd51034f03"
+    },
+    {
+      "file": "hub-payload-07.json",
+      "bytes": 1000012,
+      "sha256": "e8f6bd99bf475caa8ec040e43e320f0468cd343323acb35e6b0927986e32b491"
+    },
+    {
+      "file": "hub-payload-08.json",
+      "bytes": 1000012,
+      "sha256": "e4b60230b3a5b1b783b56083365bd8bcf1d4133db04880d1a75c5fc6444deb50"
+    },
+    {
+      "file": "hub-payload-09.json",
+      "bytes": 1000012,
+      "sha256": "5ac118e18b265066e67336233e10b00b901b5cc12cbb32575550adbaaf3a2bf8"
+    },
+    {
+      "file": "hub-payload-10.json",
+      "bytes": 1000012,
+      "sha256": "09211dc7b0a36aa6a2a046c4abe4bacbf1bd9802522b5e8bcc587a477c180097"
+    },
+    {
+      "file": "hub-payload-11.json",
+      "bytes": 1000012,
+      "sha256": "3936be28a975a6d6e9a6acd1561374330d6af888a19366e3d5ebc6ee9e8f2a53"
+    },
+    {
+      "file": "hub-payload-12.json",
+      "bytes": 1000012,
+      "sha256": "0cc6ea97dcef84387f0f16040a030dae93e53b9e3ff41716ba9751edb3006a21"
+    },
+    {
+      "file": "hub-payload-13.json",
+      "bytes": 1000012,
+      "sha256": "3be78bc83feeedc6eabddda4c10a243905b421328da34fbc6a9e42662e674af3"
+    },
+    {
+      "file": "hub-payload-14.json",
+      "bytes": 1000012,
+      "sha256": "3ee1a678c058bb67c1bf83266c5a4b9c6d32395a49abaef0ca8d67dbe1036cab"
+    },
+    {
+      "file": "hub-payload-15.json",
+      "bytes": 1000012,
+      "sha256": "0bab3a26debe445abe8170264a4fd3f6ec1954021fa8c7e35b54fbd7e8a5ae07"
+    },
+    {
+      "file": "hub-payload-16.json",
+      "bytes": 1000012,
+      "sha256": "2959f74a39aa713dbbede83254a159b32defbbbcb25cdb70bb08bc334be4e3dc"
+    },
+    {
+      "file": "hub-payload-17.json",
+      "bytes": 1000012,
+      "sha256": "9b931dfd8c9b2d450235e4b7f70f83e5e6e8cc68e032e91c3b59683779f00e83"
+    },
+    {
+      "file": "hub-payload-18.json",
+      "bytes": 1000012,
+      "sha256": "a72c30306a13f303039a247b9d2620ab704e4ea7d5bbb783206db3dae8863fa5"
+    },
+    {
+      "file": "hub-payload-19.json",
+      "bytes": 1000012,
+      "sha256": "fea7aed50d7d912aedd89bde1a183764be617cc949ae2fd3ce622821a35b41be"
+    },
+    {
+      "file": "hub-payload-20.json",
+      "bytes": 1000012,
+      "sha256": "e9537c151103891ea3c5db1880df2d092a46b310a4209037fbd68821e720952f"
+    },
+    {
+      "file": "hub-payload-21.json",
+      "bytes": 1000012,
+      "sha256": "1132b061cd12ed8d8bdff11000c4b9ebddc04febf2f17fe6909477b03f28c935"
+    },
+    {
+      "file": "hub-payload-22.json",
+      "bytes": 1000012,
+      "sha256": "6163acf132c0c8a4e7191754822e9b8804b91a0946e32856cc6e8136c174a727"
+    },
+    {
+      "file": "hub-payload-23.json",
+      "bytes": 1000012,
+      "sha256": "c30c551dd2196d3ae825abf32c64344268b85966f99b9f3ec9722c46ca5577c2"
+    },
+    {
+      "file": "hub-payload-24.json",
+      "bytes": 1000012,
+      "sha256": "b249f9af7a81f45249905557a01294929657602ac7895496465ba7bc4c70493b"
+    },
+    {
+      "file": "hub-payload-25.json",
+      "bytes": 1000012,
+      "sha256": "68f5c69f40ba2a69de8a7a042af993bc6e8fd1d3f83ac0ab8b5af33e34be315c"
+    },
+    {
+      "file": "hub-payload-26.json",
+      "bytes": 1000012,
+      "sha256": "1f331b8caa4601336ecd27b762f9f315a4c184b8ed9fb24e878e4b5cf75bf654"
+    },
+    {
+      "file": "hub-payload-27.json",
+      "bytes": 1000012,
+      "sha256": "92a48b5f755273b18168841c7dd50e9d50c291fcd82d9c620ca8f8c9449ef2e7"
+    },
+    {
+      "file": "hub-payload-28.json",
+      "bytes": 1000012,
+      "sha256": "f5a132385084fea1082131abfd1299e81a2ef2212e6eac33634d49e17c535e57"
+    },
+    {
+      "file": "hub-payload-29.json",
+      "bytes": 1000012,
+      "sha256": "c4f57ac680e626706b7d7a6d964b18deb14311c14d91e593b2ba1aedc266e331"
+    },
+    {
+      "file": "hub-payload-30.json",
+      "bytes": 1000012,
+      "sha256": "8299a739a3d2aa2261c8b6ee31e4f5f6dfeeef7d7eb1cd800cd21fcdfcdc1885"
+    },
+    {
+      "file": "hub-payload-31.json",
+      "bytes": 1000012,
+      "sha256": "fdd7f5f9fe4c734baa44b625f6a366d7656defa8d9a8d3f46afc8d595c191703"
+    },
+    {
+      "file": "hub-payload-32.json",
+      "bytes": 1000012,
+      "sha256": "df59604e67a6be5f36860c1b4bbd96aeaad825a7d576ac434e78c1063865c1e9"
+    },
+    {
+      "file": "hub-payload-33.json",
+      "bytes": 1000012,
+      "sha256": "0890a9b6992107452d62a9df268e11c1ca534d4c3892f2105657629be08647c2"
+    },
+    {
+      "file": "hub-payload-34.json",
+      "bytes": 1000012,
+      "sha256": "e4e3324fd8f6ccadf71b44dcb52de634efc16bc5f68ebf4294e414377f9cd66b"
+    },
+    {
+      "file": "hub-payload-35.json",
+      "bytes": 1000012,
+      "sha256": "dedc98e8953de63d458e3294af0758a35da21a82b338605e8442b9b80a8001db"
+    },
+    {
+      "file": "hub-payload-36.json",
+      "bytes": 1000012,
+      "sha256": "5490bcaf2a80acdd52bf428c841716065b2a2ce9ca0d85a78897a39a969676bf"
+    },
+    {
+      "file": "hub-payload-37.json",
+      "bytes": 1000012,
+      "sha256": "d1a9b0b9f215ddcbad8cde007ca5ddf4d23df4a2c09e8e2d83d66eb85eb0df35"
+    },
+    {
+      "file": "hub-payload-38.json",
+      "bytes": 1000012,
+      "sha256": "c80c4a82144e8a34c48e9b756b6397340d8f0e8caafb5512cc39fc76372dc2cd"
+    },
+    {
+      "file": "hub-payload-39.json",
+      "bytes": 1000012,
+      "sha256": "c94033a8c9e7e27e59f06c58b088f0ca2a87efc9f7d8a301752abee3cbd58604"
+    },
+    {
+      "file": "hub-payload-40.json",
+      "bytes": 1000012,
+      "sha256": "73be643c843164199de1000af06ffd3c3622a33eb9866a3ae8c260340e18288d"
+    },
+    {
+      "file": "hub-payload-41.json",
+      "bytes": 1000012,
+      "sha256": "84fa3376125fbcd45207df41b7c55440ba68d57bd89daf0ca62ff14a4e3d4c82"
+    },
+    {
+      "file": "hub-payload-42.json",
+      "bytes": 1000012,
+      "sha256": "33e08640c5697314e65d2d8b302fc0208e679786e51830b749aa2fe68649970c"
+    },
+    {
+      "file": "hub-payload-43.json",
+      "bytes": 1000012,
+      "sha256": "a98a38afb73370c2ea501e1f9f4fe5afdd08119af4061bbba578561cfc4daae5"
+    },
+    {
+      "file": "hub-payload-44.json",
+      "bytes": 1000012,
+      "sha256": "1cffe51515dc7fda0d74da4152776625593b8c589ee44ee77af83121054279b5"
+    },
+    {
+      "file": "hub-payload-45.json",
+      "bytes": 1000012,
+      "sha256": "c6cb6f46afa672f9aa31d295f1cd0e49908493a02be8d302b132b06a3ba2c23d"
+    },
+    {
+      "file": "hub-payload-46.json",
+      "bytes": 372456,
+      "sha256": "ae9fac9134cdeffb61b2c8acd1c755e868027c36e65c8be027d15eae5deba9f2"
+    }
+  ],
+  "releaseFiles": [
+    "hub.js",
+    "hub-payload-00.json",
+    "hub-payload-01.json",
+    "hub-payload-02.json",
+    "hub-payload-03.json",
+    "hub-payload-04.json",
+    "hub-payload-05.json",
+    "hub-payload-06.json",
+    "hub-payload-07.json",
+    "hub-payload-08.json",
+    "hub-payload-09.json",
+    "hub-payload-10.json",
+    "hub-payload-11.json",
+    "hub-payload-12.json",
+    "hub-payload-13.json",
+    "hub-payload-14.json",
+    "hub-payload-15.json",
+    "hub-payload-16.json",
+    "hub-payload-17.json",
+    "hub-payload-18.json",
+    "hub-payload-19.json",
+    "hub-payload-20.json",
+    "hub-payload-21.json",
+    "hub-payload-22.json",
+    "hub-payload-23.json",
+    "hub-payload-24.json",
+    "hub-payload-25.json",
+    "hub-payload-26.json",
+    "hub-payload-27.json",
+    "hub-payload-28.json",
+    "hub-payload-29.json",
+    "hub-payload-30.json",
+    "hub-payload-31.json",
+    "hub-payload-32.json",
+    "hub-payload-33.json",
+    "hub-payload-34.json",
+    "hub-payload-35.json",
+    "hub-payload-36.json",
+    "hub-payload-37.json",
+    "hub-payload-38.json",
+    "hub-payload-39.json",
+    "hub-payload-40.json",
+    "hub-payload-41.json",
+    "hub-payload-42.json",
+    "hub-payload-43.json",
+    "hub-payload-44.json",
+    "hub-payload-45.json",
+    "hub-payload-46.json"
+  ],
+  "auxiliaryMedia": {
+    "commit": "a838974cd05bd93dcbaab61b79113a6334f9149a",
+    "files": [
+      "launch60-media/fishy-on-me.mp3",
+      "launch60-media/london.mp3",
+      "launch60-media/janice-stfu.mp3",
+      "launch60-media/hotline-bling.mp3"
+    ],
+    "purpose": "Identical user-uploaded audio fallback for browsers that reject embedded MP3 media."
+  },
+  "publicationWarning": "Only releaseFiles, public README and the listed auxiliaryMedia are public. A configured launcher contains private demo credentials and must not be uploaded to the repository.",
+  "changes": [
+    "Study uses direct-provider paths instead of an HTML-runner backend.",
+    "Provider credentials are supplied by a private launcher, never the public CDN files."
+  ]
+}

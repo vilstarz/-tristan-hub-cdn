@@ -1,6 +1,12 @@
 # Tristan Hub CDN Package
 
-This package builds the short W3Schools loader for the complete nine-app v63 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+This package builds the short W3Schools loader for the complete nine-app v64 hub, including the original game filenames and jsDelivr game-opening code. It does not open chatgpt.site, github.io or the separate hosted apps. Check `publication.json` for the last verified public release.
+
+v64 adds locally calculated function graphs, KaTeX equations, a worker-based math lab, three user-uploaded launch clips, rotating anime-style effects and the uploaded hub boot movie. Horror footage is reserved for Horror-category games. Clips 2 and 3 retain their original audio. Browser autoplay permission may still require a tap.
+
+Remote games are still fetched from the original jsDelivr URLs and opened in a new tab. A prepared HTML blob navigation preserves source base URLs and avoids parser-blocking `document.write` script stalls. Small fetch-wrapper games are resolved before opening; known broken optional portal scripts are removed. Publisher resources can still be unavailable.
+
+Public broadcasts now have WebSocket delivery, periodic HTTP recovery and foreground wake-up. Global Chat uses the Tristan Hub public relay alongside existing peer connections. Text, reactions and supported media can arrive without WebRTC. Relay media is limited to 1.8 MB per file, up to 50 recent packets and eight attachments per room are retained for up to one hour, and relay readers do not have a reliable total online count. Larger files require a connected peer. Service allowances and network restrictions still apply. This separate Cloudflare backend is needed for live relay features, not for opening the CDN hub or its other apps. No plan upgrade is part of this release.
 
 `build.mjs` creates `release/hub.js` and bounded JSON payloads. That JavaScript downloads and verifies the bundled HTML in the HTML runner. Study uses its existing direct Gemini/Puter code instead of calling a nonexistent W3Schools `/api` server. Original v35 and v36 files are not edited.
 
