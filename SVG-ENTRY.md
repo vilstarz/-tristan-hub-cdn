@@ -19,6 +19,11 @@ its client credentials. Share it only intentionally. The generated private
 fragment and configured-link files must not be committed to the public repo.
 The bare link has no embedded provider keys; other apps still open normally.
 
+v64 keeps the entry and complete app bundle on jsDelivr. Live announcements,
+broadcasts and the Global Chat relay use the separate Tristan Hub Cloudflare
+backend. That connection is not needed to open the hub or use offline tools.
+Network restrictions and service quotas can still interrupt online features.
+
 The entry supports camera, microphone, screen capture, clipboard and fullscreen
 features where the browser supports them and the user grants permission. It
 does not remove provider quotas or defeat network restrictions. Different
