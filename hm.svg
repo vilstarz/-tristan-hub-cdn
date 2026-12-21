@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="100%" height="100%" viewBox="0 0 1600 900" preserveAspectRatio="none" style="position:fixed;inset:0;width:100vw;height:100dvh;background:#081723" role="document" aria-label="HydroMind interactive simulation">
+  <title>HydroMind | Interactive cooling simulation</title>
+  <foreignObject x="0" y="0" width="1600" height="900">
+    <xhtml:div style="position:relative;width:100%;height:100%;background:#081723;color:#deeff6;font:16px system-ui;overflow:hidden">
+      <xhtml:div id="status" style="position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px">
+        <xhtml:h1 style="color:#54c9ed">HydroMind</xhtml:h1>
+        <xhtml:p id="message">Loading the interactive cooling simulation...</xhtml:p>
+        <xhtml:button id="retry" style="display:none;padding:12px 24px;border:0;border-radius:8px;background:#54c9ed;color:#081723;font-weight:bold;cursor:pointer">Try again</xhtml:button>
+      </xhtml:div>
+      <xhtml:iframe id="simulation" title="HydroMind simulation" allow="autoplay; fullscreen" allowfullscreen="allowfullscreen" style="position:absolute;inset:0;width:100%;height:100%;border:0;visibility:hidden;background:#081723"></xhtml:iframe>
+    </xhtml:div>
+  </foreignObject>
+  <script type="application/ecmascript"><![CDATA[
+    (function () {
+      const frame = document.getElementById('simulation');
+      const status = document.getElementById('status');
+      const message = document.getElementById('message');
+      const retry = document.getElementById('retry');
+      async function start() {
+        retry.style.display = 'none';
+        message.textContent = 'Loading the interactive cooling simulation...';
+        try {
+          const source = new URL('./hydromind/meltdown-finale.html', location.href);
+          const response = await fetch(source);
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          const html = await response.text();
+          if (!html.includes('HydroMind') || !html.includes('HydroMeltdown')) throw new Error('Simulation file missing');
+          frame.srcdoc = html;
+          frame.style.visibility = 'visible';
+          status.style.display = 'none';
+        } catch (error) {
+          message.textContent = 'The simulation could not load. ' + error.message;
+          retry.style.display = 'inline-block';
+        }
+      }
+      retry.addEventListener('click', start);
+      start();
+    })();
+  ]]></script>
+</svg>
